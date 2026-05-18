@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)file:///C:/Users/User/Desktop/TVET%20Fair/TVET%20Poster/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVET Fair 2026 - Western Region</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            background: #0a0e27;
+        }
+
+        /* Background Animation */
+        @keyframes floatAnimation {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes glowPulse {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+
+        .container {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f0f2e 0%, #1a0033 50%, #0d1b3d 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        /* Animated Background Elements */
+        .background-element {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.1;
+            animation: floatAnimation 6s ease-in-out infinite;
+        }
+
+        .element-1 {
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(135deg, #00d4ff, #0099ff);
+            top: -200px;
+            right: -200px;
+            animation-delay: 0s;
+        }
+
+        .element-2 {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #ff006e, #8338ec);
+            bottom: -150px;
+            left: -150px;
+            animation-delay: 2s;
+        }
+
+        .element-3 {
+            width: 350px;
+            height: 350px;
+            background: linear-gradient(135deg, #00d4ff, #ff006e);
+            bottom: 100px;
+            right: -175px;
+            animation-delay: 4s;
+        }
+
+        /* Main Content */
+        .poster {
+            position: relative;
+            z-index: 10;
+            background: rgba(15, 15, 46, 0.8);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            border-radius: 20px;
+            padding: 60px;
+            max-width: 900px;
+            box-shadow: 0 20px 60px rgba(0, 212, 255, 0.2),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            animation: glowPulse 3s ease-in-out infinite;
+        }
+
+        /* Header Section */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .year-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #00d4ff, #0099ff);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .main-title {
+            font-size: 48px;
+            font-weight: 900;
+            background: linear-gradient(135deg, #00d4ff, #0099ff, #8338ec, #ff006e);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            animation: gradientShift 4s ease infinite;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .region-subtitle {
+            font-size: 24px;
+            color: #00d4ff;
+            margin-bottom: 30px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* Theme Section */
+        .theme-section {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(131, 56, 236, 0.1));
+            border-left: 4px solid #00d4ff;
+            padding: 30px;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .theme-label {
+            font-size: 14px;
+            color: #00d4ff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        .theme-text {
+            font-size: 22px;
+            color: #ffffff;
+            line-height: 1.6;
+            font-weight: 600;
+        }
+
+        /* Project Title Section */
+        .project-section {
+            background: linear-gradient(135deg, rgba(255, 0, 110, 0.1), rgba(0, 212, 255, 0.1));
+            border-left: 4px solid #ff006e;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+
+        .project-label {
+            font-size: 12px;
+            color: #ff006e;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        .project-title {
+            font-size: 28px;
+            color: #ffffff;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Sub-theme Section */
+        .subtheme-section {
+            background: linear-gradient(135deg, rgba(131, 56, 236, 0.1), rgba(255, 0, 110, 0.1));
+            border-left: 4px solid #8338ec;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+
+        .subtheme-label {
+            font-size: 12px;
+            color: #8338ec;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        .subtheme-text {
+            font-size: 20px;
+            color: #ffffff;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        /* Keywords Section */
+        .keywords-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 40px;
+            justify-content: center;
+        }
+
+        .keyword {
+            background: linear-gradient(135deg, #00d4ff, #0099ff);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .keyword:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 212, 255, 0.5);
+        }
+
+        .keyword.innovation {
+            background: linear-gradient(135deg, #ff006e, #8338ec);
+            box-shadow: 0 4px 15px rgba(255, 0, 110, 0.3);
+        }
+
+        .keyword.innovation:hover {
+            box-shadow: 0 8px 25px rgba(255, 0, 110, 0.5);
+        }
+
+        .keyword.robotics {
+            background: linear-gradient(135deg, #8338ec, #00d4ff);
+            box-shadow: 0 4px 15px rgba(131, 56, 236, 0.3);
+        }
+
+        .keyword.robotics:hover {
+            box-shadow: 0 8px 25px rgba(131, 56, 236, 0.5);
+        }
+
+        .keyword.research {
+            background: linear-gradient(135deg, #00d4ff, #ff006e);
+            box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+        }
+
+        .keyword.research:hover {
+            box-shadow: 0 8px 25px rgba(0, 212, 255, 0.5);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+            margin-top: 30px;
+        }
+
+        .footer-text {
+            color: #00d4ff;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .poster {
+                padding: 40px 25px;
+            }
+
+            .main-title {
+                font-size: 32px;
+            }
+
+            .region-subtitle {
+                font-size: 18px;
+            }
+
+            .theme-text {
+                font-size: 16px;
+            }
+
+            .project-title {
+                font-size: 20px;
+            }
+
+            .subtheme-text {
+                font-size: 16px;
+            }
+
+            .keywords-section {
+                gap: 10px;
+            }
+
+            .keyword {
+                font-size: 12px;
+                padding: 10px 16px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .poster {
+                padding: 25px 15px;
+            }
+
+            .main-title {
+                font-size: 24px;
+            }
+
+            .region-subtitle {
+                font-size: 14px;
+            }
+
+            .theme-text {
+                font-size: 14px;
+            }
+
+            .project-title {
+                font-size: 16px;
+            }
+
+            .subtheme-text {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Animated Background Elements -->
+        <div class="background-element element-1"></div>
+        <div class="background-element element-2"></div>
+        <div class="background-element element-3"></div>
+
+        <!-- Poster Content -->
+        <div class="poster">
+            <!-- Header -->
+            <div class="header">
+                <div class="year-badge">2026</div>
+                <h1 class="main-title">TVET Fair</h1>
+                <p class="region-subtitle">Western Region</p>
+            </div>
+
+            <!-- Main Theme -->
+            <div class="theme-section">
+                <p class="theme-label">🚀 Main Theme</p>
+                <p class="theme-text">Transforming Tomorrow Today: TVET Powering Bottom-Up Transformation Through Skilling, Innovation, Robotics and Research</p>
+            </div>
+
+            <!-- Project Title -->
+            <div class="project-section">
+                <p class="project-label">💡 Project Title</p>
+                <p class="project-title">MaTTI Student Online Clearance Management System</p>
+            </div>
+
+            <!-- Sub-theme -->
+            <div class="subtheme-section">
+                <p class="subtheme-label">⚡ Sub-Theme</p>
+                <p class="subtheme-text">Innovation, Digitization and Commercialization</p>
+            </div>
+
+            <!-- Keywords -->
+            <div class="keywords-section">
+                <span class="keyword innovation">Innovation</span>
+                <span class="keyword">Skilling</span>
+                <span class="keyword robotics">Robotics</span>
+                <span class="keyword research">Research</span>
+                <span class="keyword innovation">Digitization</span>
+                <span class="keyword">Commercialization</span>
+                <span class="keyword">Transformation</span>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <p class="footer-text">Empowering Skills • Driving Innovation • Building the Future</p>
+            </div>
+        </div>
+    </div>
+
+
+</body></html>
